@@ -1,0 +1,26 @@
+.app {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+
+}
+
+/* Full-screen overlay */
+.modal-overlay {
+    position: fixed;
+    /* stay over the page */
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.3);
+    /* dim the homepage */
+    display: flex;
+    justify-content: center;
+    /* center horizontally */
+    align-items: center;
+    /* center vertically */
+    z-index: 1000;
+    /* on top of everything */
+}
